@@ -4,16 +4,24 @@ The Passvault desktop version is a simple command line client that can run on an
 
 [Installation](#installation)  
 [[Usage|Usage]]  
-[[Known Issues|https://github.com/ErikDeveloperNot/Android_PassVault/wiki/Known-Issues]]  
-[[Work Arounds|Work Arounds]]
+[[Known Issues (links to another project)|https://github.com/ErikDeveloperNot/Android_PassVault/wiki/Known-Issues]]  
+[[Work Arounds (links to another project)|https://github.com/ErikDeveloperNot/Android_PassVault/wiki/Work-Arounds]]
 
 ### Installation
 
-Download the [[latest release|https://github.com/ErikDeveloperNot/Passvault/blob/master/Passvault/release/Passvault-1.0.zip]]  
+Download the [[latest release|https://github.com/ErikDeveloperNot/Passvault/blob/master/Passvault/release/Passvault-1.0.zip]] and unzip it into the desired installation directory.
+---
+## Linux/Mac  
+* Run  `./install.sh`
+* On Mac this will create a Passvault application and copy it to the desktop
+* On Linux it will modify the passvault.sh script with the correct directory path and copy a launcher to the desktop   
   
-1. Unzip the release in the directory you want to install in.
-2. This will create a script file passvault.sh and hidden directory .passvault
-3. Run the following command from a terminal window in the directory Passvault was unzipped into. 
-`chmod 744 passvault.sh`
-4. Edit the passvault.sh script with `vi` or any editor you are comfortable with.
-5. Optionally you can set your systems PATH variable to include this directory or create a symbolic link to passvault.sh from a directory in your current path. 
+## Windows
+* Run `install.bat`
+* This will modify the passvault.bat file with the install directory path and create a shortcut on the desktop  
+  
+## Non-GUI Linux and other flavors of UNIX
+* Run `./install.sh`
+* This will modify the passvault.sh script with the correct directory path.  
+  
+_Tested operating systems, Ubuntu 16, CentOS 7, macOS Sierra, Windows 10_
