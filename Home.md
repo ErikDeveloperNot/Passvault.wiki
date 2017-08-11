@@ -7,21 +7,21 @@ The Passvault desktop version is a simple command line client that can run on an
 [[Known Issues (links to another project)|https://github.com/ErikDeveloperNot/Android_PassVault/wiki/Known-Issues]]  
 [[Work Arounds (links to another project)|https://github.com/ErikDeveloperNot/Android_PassVault/wiki/Work-Arounds]]
 
-### Installation
+## Installation
 
 Download the [[latest release|https://github.com/ErikDeveloperNot/Passvault/blob/master/Passvault/release/Passvault-1.0.zip]] and unzip it into the desired installation directory.
 ---
-## Linux/Mac  
+### Linux/Mac  
 * Run  `./install.sh`
 * On Mac this will create a Passvault application and copy it to the desktop
 * On Linux it will modify the passvault.sh script with the correct directory path and copy a launcher to the desktop   
   
-## Windows
+### Windows
 * Run `install.bat`
 * This will modify the passvault.bat file with the install directory path and create a shortcut on the desktop  
   
-## Non-GUI Linux and other flavors of UNIX
+### Non-GUI Linux and other flavors of UNIX
 * Run `./install.sh`
 * This will modify the passvault.sh script with the correct directory path.  
-  
+---
 _Tested operating systems, Ubuntu 16, CentOS 7, macOS Sierra, Windows 10_
