@@ -1,6 +1,9 @@
 # Welcome to the Passvault wiki!
 ---
-The Passvault desktop version is a simple command line client that can run on any system with Java 7 or later installed. Accounts can synced to other systems running Passvault as well as the [[Android client version|https://play.google.com/store/apps/details?id=com.erikdeveloper.passvault]] using either your own sync gateway or a free service sync gateway which will require registering an account on.
+The Passvault desktop version is a simple command line client that can run on any system with Java 7 or later installed. Accounts can synced to other systems running Passvault as well
+* iOS available on the [App Store](https://itunes.apple.com/us/app/passvault-password-manager/id1330943358?ls=1&mt=8)
+* Android available on the [PlayStore](https://play.google.com/store/apps/details?id=com.erikdeveloper.passvault)
+* Desktop GUI version available on [GutHub](https://github.com/ErikDeveloperNot/PassvaultFX/releases)
 
 [Installation](#installation)  
 [[Usage|Usage]]  
